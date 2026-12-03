@@ -3,7 +3,7 @@ title: "Custom ESP32-S3 hub with MAGSAFE!"
 github: "https://github.com/MinoMark/MAGSAFE-ESP32-S3-HUB"
 description: "I'm using an ESP32-S3-WROOM-1-N16R8 with MAGSAFE to create a hub to control varius things around the house, or just a basic desk accessory, this project will have 1 speaker with an adapter from my custom pcb encasing to hold the amplifier and the speakers using simple Interfaces for the audio amplifier!\n\nA battery will be included as well, so there will be a 5v to 3.3v reduction circuirt (MAGSAFE causes this)."
 created_at: "2026-11-05"
-total_time: "18h 24m"
+total_time: "19h 24m"
 ---
 
 # November 5, 2026: Design the first schematic
@@ -160,3 +160,20 @@ A little later, I made all the diagrams for wiring the modules together and put 
 ![](https://fabricate.hackclub-assets.com/583fbf79f98497f77c7b4ff2f0c0f511db1347032e0e2965613a35d661d2a59b/image-png/Diagram.png)
 
 **Total time spent: 30m**
+
+# December 2, 2026: Fixed Reviewers Request
+
+I've changed a lot, some minor, and others causing some issues.
+
+The reviewer asked to make the board edges curved, so I did. As well as that, I fixed the schematic, removing an LDO and using the original LDO tha is for the ESP chip so they would work together.
+
+I also bought a hotplate for soldering so I'm able to manufacture this myself. I removed all 0 ohm resistors and rerouted some traces, as well as made the 3v3 traces thicker.
+
+(for reviewer) Please check the logs so you can see that I've already made the "case" the logs name is "case".
+
+![](https://fabricate.hackclub-assets.com/a690a81cb8d669d6822b376cdda35ec4d4167ad3e20abde2401b98cefd9f2ba2/image-png/Screenshot%202026-12-03%20174045.png)
+![](https://fabricate.hackclub-assets.com/64292dd8ec34528f1c7639a87a0d0b35e8b9a8d23b9eba2f077405902cf65e54/image-png/Screenshot%202026-12-03%20174137.png)
+![](https://fabricate.hackclub-assets.com/171f06e44db88a6d0173043c79b39e6d9a2abe9d891365287f4aa95944e0c4b3/image-png/Screenshot%202026-12-03%20174648.png)
+![](https://fabricate.hackclub-assets.com/3d496606774a7ebe66694b345ec9230b99ad05dee0f230d326830546c4ba5cc5/image-png/Screenshot%202026-12-03%20174656.png)
+
+**Total time spent: 1h**

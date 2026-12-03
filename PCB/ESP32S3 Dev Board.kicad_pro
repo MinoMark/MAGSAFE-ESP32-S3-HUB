@@ -535,7 +535,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.35,
+        "track_width": 0.5,
         "tuning_profile": "",
         "via_diameter": 0.2,
         "via_drill": 0.2
@@ -569,6 +569,14 @@
       {
         "netclass": "3V3+ Power",
         "pattern": "+3V3"
+      },
+      {
+        "netclass": "Power 5V+",
+        "pattern": "/LDO_IN"
+      },
+      {
+        "netclass": "Power 5V+",
+        "pattern": "/BMS_OUT"
       }
     ]
   },

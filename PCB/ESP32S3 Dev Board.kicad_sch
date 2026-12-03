@@ -6786,7 +6786,7 @@
 		)
 		(uuid "2e10aa95-b125-45fa-9094-26e61b5bd344")
 	)
-	(text "LDO 3.3V\n"
+	(text "LDO 3.3V (single regulator; USB via D1, battery via D5)\n"
 		(exclude_from_sim no)
 		(at 88.9 88.9 0)
 		(effects
@@ -6801,7 +6801,7 @@
 	)
 	(text "The output of the battery\nfrom the battery management\nboard goes in here ^"
 		(exclude_from_sim no)
-		(at 259.08 162.56 0)
+		(at 259.715 163.195 0)
 		(effects
 			(font
 				(size 0.762 0.762)
@@ -6856,7 +6856,7 @@
 		)
 		(uuid "9bdcd4a5-6c38-4cb5-aba8-c04ac2a6d2cc")
 	)
-	(text "5v to 3V3 Stepdown"
+	(text "Battery OR-ing diode (D5 -> LDO_IN)"
 		(exclude_from_sim no)
 		(at 284.48 148.59 0)
 		(effects
@@ -6986,12 +6986,6 @@
 		(uuid "3fd11c4b-ab1f-43b7-93c7-44cc98a024e9")
 	)
 	(junction
-		(at 297.18 160.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "47809b6a-a1aa-48a4-b9d1-e1e4c6b562db")
-	)
-	(junction
 		(at 306.07 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7008,18 +7002,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5153df0a-23ac-4d4f-a03a-60b1c836f585")
-	)
-	(junction
-		(at 275.59 160.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "570091f9-dedf-43a2-baf2-fa927621762b")
-	)
-	(junction
-		(at 306.07 160.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "57ec42d9-7f43-4862-b2b7-73dd2ff6693e")
 	)
 	(junction
 		(at 270.51 105.41)
@@ -7165,23 +7147,13 @@
 	)
 	(wire
 		(pts
-			(xy 274.32 160.02) (xy 275.59 160.02)
+			(xy 274.32 160.02) (xy 278.13 160.02)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "05b56bd2-5f84-4806-aa2f-a9acaad50e67")
-	)
-	(wire
-		(pts
-			(xy 276.86 162.56) (xy 275.59 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "09b688a6-5e13-4000-a70b-ca84714af447")
 	)
 	(wire
 		(pts
@@ -7245,7 +7217,7 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 149.86) (xy 261.62 149.86)
+			(xy 290.83 168.91) (xy 294.64 168.91)
 		)
 		(stroke
 			(width 0)
@@ -7305,6 +7277,16 @@
 	)
 	(wire
 		(pts
+			(xy 275.59 100.33) (xy 320.04 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a24b4a9-a4bf-4673-b7b5-814dd0fd8352")
+	)
+	(wire
+		(pts
 			(xy 285.75 133.35) (xy 285.75 130.81)
 		)
 		(stroke
@@ -7342,16 +7324,6 @@
 			(type default)
 		)
 		(uuid "261c7d65-ede5-4aff-88db-f77a411b916e")
-	)
-	(wire
-		(pts
-			(xy 275.59 160.02) (xy 276.86 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26b32597-b48a-4dba-b2a5-5ea0e3c67802")
 	)
 	(wire
 		(pts
@@ -7565,6 +7537,16 @@
 	)
 	(wire
 		(pts
+			(xy 76.2 100.33) (xy 76.2 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e36cf7f-a592-4e17-9cfb-5fed84a8739c")
+	)
+	(wire
+		(pts
 			(xy 365.76 171.45) (xy 373.38 171.45)
 		)
 		(stroke
@@ -7612,16 +7594,6 @@
 			(type default)
 		)
 		(uuid "517d9c52-c002-4a83-99c1-30af1029f939")
-	)
-	(wire
-		(pts
-			(xy 297.18 167.64) (xy 297.18 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "557c1837-bd0e-4efa-83f5-263366a26d27")
 	)
 	(wire
 		(pts
@@ -7725,16 +7697,6 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 160.02) (xy 306.07 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "652cdb93-d061-4cad-87ee-13488df98cdf")
-	)
-	(wire
-		(pts
 			(xy 82.55 39.37) (xy 80.01 39.37)
 		)
 		(stroke
@@ -7785,16 +7747,6 @@
 	)
 	(wire
 		(pts
-			(xy 283.21 100.33) (xy 320.04 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "712ef1f5-bb1d-4023-adc4-c44357695595")
-	)
-	(wire
-		(pts
 			(xy 275.59 105.41) (xy 270.51 105.41)
 		)
 		(stroke
@@ -7822,16 +7774,6 @@
 			(type default)
 		)
 		(uuid "75171a11-6e0a-4690-8175-4d2867583aa4")
-	)
-	(wire
-		(pts
-			(xy 292.1 160.02) (xy 297.18 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "75cf87dd-fe03-4a17-8446-50f0e9837451")
 	)
 	(wire
 		(pts
@@ -7975,16 +7917,6 @@
 	)
 	(wire
 		(pts
-			(xy 306.07 160.02) (xy 306.07 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "879f66bd-ae12-4066-9e59-454941fde04d")
-	)
-	(wire
-		(pts
 			(xy 293.37 97.79) (xy 293.37 95.25)
 		)
 		(stroke
@@ -8012,6 +7944,16 @@
 			(type default)
 		)
 		(uuid "88ff12ed-c53b-4039-9473-3ff5efd8cb6e")
+	)
+	(wire
+		(pts
+			(xy 275.59 102.87) (xy 320.04 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8af4f11a-625c-4cea-99cc-ed353996c96a")
 	)
 	(wire
 		(pts
@@ -8062,16 +8004,6 @@
 			(type default)
 		)
 		(uuid "8f6673ab-4e48-486a-8e5b-bbcb7ce9346a")
-	)
-	(wire
-		(pts
-			(xy 297.18 160.02) (xy 297.18 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "90abf837-c444-4482-b10b-cea57a6149ab")
 	)
 	(wire
 		(pts
@@ -8225,7 +8157,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 40.64) (xy 85.09 40.64)
+			(xy 82.55 40.64) (xy 87.63 40.64)
 		)
 		(stroke
 			(width 0)
@@ -8262,16 +8194,6 @@
 			(type default)
 		)
 		(uuid "b3aaa9c1-e0ec-4edf-9c06-3df5479d89b6")
-	)
-	(wire
-		(pts
-			(xy 283.21 102.87) (xy 320.04 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b4bc7e2f-1514-4f65-acd8-6c834b860f5f")
 	)
 	(wire
 		(pts
@@ -8392,16 +8314,6 @@
 			(type default)
 		)
 		(uuid "c77993ec-20dc-4c04-887c-1ac54cdc8b8d")
-	)
-	(wire
-		(pts
-			(xy 306.07 156.21) (xy 306.07 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7e95a69-bbcc-4ae1-8453-5bd30a7a25aa")
 	)
 	(wire
 		(pts
@@ -8545,7 +8457,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 41.91) (xy 85.09 40.64)
+			(xy 87.63 41.91) (xy 87.63 40.64)
 		)
 		(stroke
 			(width 0)
@@ -8572,16 +8484,6 @@
 			(type default)
 		)
 		(uuid "ddafbe41-b337-4b1a-af18-0596e5777005")
-	)
-	(wire
-		(pts
-			(xy 306.07 172.72) (xy 306.07 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de117e20-8481-4f80-8cdb-78df2f67c8b6")
 	)
 	(wire
 		(pts
@@ -8685,13 +8587,13 @@
 	)
 	(wire
 		(pts
-			(xy 275.59 162.56) (xy 275.59 160.02)
+			(xy 285.75 160.02) (xy 290.83 160.02)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "eb8006c6-bb83-4c78-afc4-3e5a5d45dd4e")
+		(uuid "ea3378ad-7b1f-4d4a-8ff3-0042ca92a172")
 	)
 	(wire
 		(pts
@@ -8702,16 +8604,6 @@
 			(type default)
 		)
 		(uuid "ec3e2c05-8217-4703-a4fc-a2df28763776")
-	)
-	(wire
-		(pts
-			(xy 284.48 170.18) (xy 284.48 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f2fdb728-7c52-4096-9f9c-ec4eb295ae08")
 	)
 	(wire
 		(pts
@@ -8745,7 +8637,7 @@
 	)
 	(wire
 		(pts
-			(xy 262.89 160.02) (xy 274.32 160.02)
+			(xy 257.81 160.02) (xy 274.32 160.02)
 		)
 		(stroke
 			(width 0)
@@ -8813,6 +8705,16 @@
 		)
 		(uuid "0524c52c-17fa-4dbc-805e-8fb3e3c3e3da")
 	)
+	(label "LDO_IN"
+		(at 290.83 160.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "08f132c5-31b4-4da3-90c1-61a8c6493964")
+	)
 	(label "USB_CC1"
 		(at 59.69 39.37 0)
 		(effects
@@ -8863,6 +8765,16 @@
 		)
 		(uuid "5763f19b-6b74-4c75-86b1-e75e8580ef31")
 	)
+	(label "BMS_OUT"
+		(at 259.08 160.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6e77411d-ebba-4766-92c0-02698388ec12")
+	)
 	(label "EN"
 		(at 314.96 57.15 0)
 		(effects
@@ -8872,6 +8784,26 @@
 			(justify left bottom)
 		)
 		(uuid "72befcef-0d5a-4189-986a-8eb083575107")
+	)
+	(label "XTAL_32K_P"
+		(at 279.4 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "802a3e95-9462-41b1-a09b-e2a725023513")
+	)
+	(label "LDO_IN"
+		(at 71.12 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "81acde82-e7b4-4fe3-a773-602735a22c27")
 	)
 	(label "IO47"
 		(at 350.52 100.33 0)
@@ -9022,6 +8954,16 @@
 			(justify left bottom)
 		)
 		(uuid "ebe7865e-d628-4d7a-844d-2784df8b60af")
+	)
+	(label "XTAL_32K_N"
+		(at 279.4 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f9a18d02-dd64-4538-a06c-48395df2dbd7")
 	)
 	(global_label "USB_RTS"
 		(shape input)
@@ -10372,207 +10314,6 @@
 		)
 	)
 	(symbol
-		(lib_id "jlcpcb-basic-capacitor-0402:1uF,25V,X5R ")
-		(at 306.07 165.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "040fccec-90b6-46a2-95f6-3c316d63349b")
-		(property "Reference" "C6"
-			(at 307.086 162.306 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF,16V,X7R"
-			(at 307.594 165.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 306.07 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C1525.pdf"
-			(at 306.07 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "CAP CER 100nF 16V X7R 0402"
-			(at 306.07 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFG" "Samsung Electro-Mechanics"
-			(at 306.07 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.001 0.001)
-				)
-			)
-		)
-		(property "LCSC" "C1525"
-			(at 310.388 167.386 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFGPN" "CL05B104KO5NNNC"
-			(at 306.07 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C1525.html"
-			(at 306.07 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" ""
-			(at 306.07 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05B104KO5NNNC"
-			(at 306.07 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Name" ""
-			(at 306.07 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 306.07 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Price/Stock" ""
-			(at 306.07 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Line Total" "0.012"
-			(at 306.07 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Unit Price" "0.0024"
-			(at 306.07 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a68b4ab8-fb17-4a92-a735-41a463991236")
-		)
-		(pin "2"
-			(uuid "d8a21eb5-f540-4dc2-87d4-402fb66d08bd")
-		)
-		(instances
-			(project "ESP32S3 Dev Board"
-				(path "/50801038-c9eb-47a5-b248-5dd20448c4b5"
-					(reference "C6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 339.09 109.22 90)
 		(unit 1)
@@ -10871,8 +10612,8 @@
 				)
 			)
 		)
-		(property "Value" "22"
-			(at 362.2566 69.8111 90)
+		(property "Value" "0402,22"
+			(at 361.95 74.295 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10892,7 +10633,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C25152.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25092.pdf"
 			(at 361.95 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -10903,7 +10644,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 22Ω ±5% 62.5mW 0402"
+		(property "Description" "RES 22Ω ±1% 62.5mW 0402"
 			(at 361.95 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -10914,7 +10655,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25152"
+		(property "LCSC" "C25092"
 			(at 361.95 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10924,7 +10665,7 @@
 				)
 			)
 		)
-		(property "MFGPN" "0402WGJ0220TCE"
+		(property "MFGPN" "0402WGF220JTCE"
 			(at 361.95 69.85 90)
 			(hide yes)
 			(show_name no)
@@ -10935,7 +10676,7 @@
 				)
 			)
 		)
-		(property "link" "https://www.lcsc.com/product-detail/C25152.html"
+		(property "link" "https://www.lcsc.com/product-detail/C25092.html"
 			(at 361.95 69.85 90)
 			(hide yes)
 			(show_name no)
@@ -10968,7 +10709,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGJ0220TCE"
+		(property "MPN" "0402WGF220JTCE"
 			(at 361.95 69.85 90)
 			(hide yes)
 			(show_name no)
@@ -11012,7 +10753,7 @@
 				)
 			)
 		)
-		(property "Line Total" "0.0034"
+		(property "Line Total" "0.004"
 			(at 361.95 69.85 90)
 			(hide yes)
 			(show_name no)
@@ -11023,7 +10764,7 @@
 				)
 			)
 		)
-		(property "Unit Price" "0.0017"
+		(property "Unit Price" "0.001"
 			(at 361.95 69.85 90)
 			(hide yes)
 			(show_name no)
@@ -11444,214 +11185,6 @@
 			(project "ESP32S3 Dev Board"
 				(path "/50801038-c9eb-47a5-b248-5dd20448c4b5"
 					(reference "J7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Regulator_Linear:AP2112K-3.3")
-		(at 284.48 162.56 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "25a260ed-603d-4d3b-b996-1b0da52debc9")
-		(property "Reference" "U1"
-			(at 284.48 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AP2112K-3.3"
-			(at 284.48 156.21 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 284.48 154.305 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C51118.pdf"
-			(at 284.48 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "600mA CMOS LDO REGULATOR WITH ENABLE"
-			(at 284.48 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C51118"
-			(at 284.48 151.638 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFGPN" "AP2112K-3.3TRG1"
-			(at 284.48 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C51118.html"
-			(at 284.48 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFG" "DIODES"
-			(at 284.48 154.305 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" ""
-			(at 284.48 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "AP2112K-3.3TRG1"
-			(at 284.48 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Name" ""
-			(at 284.48 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 284.48 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Price/Stock" ""
-			(at 284.48 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Line Total" "0.3366"
-			(at 284.48 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Unit Price" "0.1683"
-			(at 284.48 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "39dc9a66-9c5f-4291-a600-963b6f23d206")
-		)
-		(pin "5"
-			(uuid "8dd65322-0845-49a5-a303-ab90eae9c521")
-		)
-		(pin "4"
-			(uuid "046de67b-e15e-4f5d-bf4f-ab4cddd6d4e6")
-		)
-		(pin "2"
-			(uuid "cde2ca49-2d68-4355-bd41-ee007d7dd5af")
-		)
-		(pin "1"
-			(uuid "43c4f2d8-fe42-44a8-a288-9eb9f83949be")
-		)
-		(instances
-			(project "ESP32S3 Dev Board"
-				(path "/50801038-c9eb-47a5-b248-5dd20448c4b5"
-					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -12221,7 +11754,7 @@
 				)
 			)
 		)
-		(property "Line Total" "0.002"
+		(property "Line Total" "0.004"
 			(at 212.09 40.64 90)
 			(hide yes)
 			(show_name no)
@@ -12422,7 +11955,7 @@
 				)
 			)
 		)
-		(property "Line Total" "0.002"
+		(property "Line Total" "0.004"
 			(at 153.67 39.37 90)
 			(hide yes)
 			(show_name no)
@@ -13437,7 +12970,7 @@
 				)
 			)
 		)
-		(property "Line Total" "0.1062"
+		(property "Line Total" "0.1416"
 			(at 52.07 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -13469,205 +13002,6 @@
 			(project "ESP32S3 Dev Board"
 				(path "/50801038-c9eb-47a5-b248-5dd20448c4b5"
 					(reference "D1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 279.4 102.87 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4405f7ab-53fb-42dc-b956-c23086deff1b")
-		(property "Reference" "R15"
-			(at 279.4 107.442 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 279.3722 102.9609 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 279.4 104.648 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C17168.pdf"
-			(at 279.4 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "RES 0Ω ±1% 62.5mW 0402"
-			(at 279.4 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C17168"
-			(at 279.654 105.41 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFGPN" "0402WGF0000TCE"
-			(at 279.4 102.87 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C17168.html"
-			(at 279.4 102.87 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFG" "UNI-ROYAL"
-			(at 279.4 104.648 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" ""
-			(at 279.4 102.87 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0402WGF0000TCE"
-			(at 279.4 102.87 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Name" ""
-			(at 279.4 102.87 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 279.4 102.87 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Price/Stock" ""
-			(at 279.4 102.87 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Line Total" "0.0024"
-			(at 279.4 102.87 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Unit Price" "0.0012"
-			(at 279.4 102.87 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5435121b-84e4-49dd-ac15-84f3d747a1a4")
-		)
-		(pin "2"
-			(uuid "96641177-0db8-470d-b749-a0df5d344a96")
-		)
-		(instances
-			(project "ESP32S3 Dev Board"
-				(path "/50801038-c9eb-47a5-b248-5dd20448c4b5"
-					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -13752,7 +13086,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 252.73 149.86 0)
+		(at 285.75 168.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13762,7 +13096,7 @@
 		(dnp no)
 		(uuid "482b702f-c0f3-4297-b2f8-db2e46cc6840")
 		(property "Reference" "J9"
-			(at 250.19 149.86 0)
+			(at 283.21 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13773,7 +13107,7 @@
 			)
 		)
 		(property "Value" "Conn_01x01_Pin"
-			(at 246.634 151.384 0)
+			(at 279.654 170.434 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13784,7 +13118,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Wire:SolderWirePad_1x01_SMD_1.5x3mm"
-			(at 252.73 149.86 0)
+			(at 285.75 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13795,7 +13129,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 252.73 149.86 0)
+			(at 285.75 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13806,7 +13140,7 @@
 			)
 		)
 		(property "Description" "Solder wire pad - no component to buy"
-			(at 252.73 149.86 0)
+			(at 285.75 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13817,7 +13151,7 @@
 			)
 		)
 		(property "LCSC" "N/A"
-			(at 252.73 149.86 0)
+			(at 285.75 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13828,7 +13162,7 @@
 			)
 		)
 		(property "MFGPN" "N/A"
-			(at 252.73 149.86 0)
+			(at 285.75 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13839,7 +13173,7 @@
 			)
 		)
 		(property "link" "N/A"
-			(at 252.73 149.86 0)
+			(at 285.75 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13850,7 +13184,7 @@
 			)
 		)
 		(property "MFG" "N/A"
-			(at 252.73 149.86 0)
+			(at 285.75 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13861,7 +13195,7 @@
 			)
 		)
 		(property "Height" ""
-			(at 252.73 149.86 0)
+			(at 285.75 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13872,7 +13206,7 @@
 			)
 		)
 		(property "MPN" "N/A"
-			(at 252.73 149.86 0)
+			(at 285.75 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13883,7 +13217,7 @@
 			)
 		)
 		(property "Manufacturer_Name" ""
-			(at 252.73 149.86 0)
+			(at 285.75 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13894,7 +13228,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 252.73 149.86 0)
+			(at 285.75 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13905,7 +13239,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 252.73 149.86 0)
+			(at 285.75 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13916,7 +13250,7 @@
 			)
 		)
 		(property "Line Total" "0"
-			(at 252.73 149.86 0)
+			(at 285.75 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13927,7 +13261,7 @@
 			)
 		)
 		(property "Unit Price" "0"
-			(at 252.73 149.86 0)
+			(at 285.75 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13961,7 +13295,7 @@
 		(dnp no)
 		(uuid "48c369a4-0347-4137-b0b5-94f44194547b")
 		(property "Reference" "C13"
-			(at 208.28 46.99 0)
+			(at 208.28 45.085 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13972,7 +13306,7 @@
 			)
 		)
 		(property "Value" "100nF,16V,X7R"
-			(at 208.28 49.53 0)
+			(at 208.28 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14016,7 +13350,7 @@
 			)
 		)
 		(property "LCSC" "C1525"
-			(at 212.09 52.0637 0)
+			(at 211.455 48.895 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14113,7 +13447,7 @@
 				)
 			)
 		)
-		(property "Line Total" "0.012"
+		(property "Line Total" "0.0096"
 			(at 205.74 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -14606,7 +13940,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "6.8pF"
+		(property "Value" "20pF"
 			(at 273.05 93.4783 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14628,7 +13962,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C1576.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C1554.pdf"
 			(at 270.51 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -14639,7 +13973,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 6.8pF 50V C0G 0402"
+		(property "Description" "CAP CER 20pF 50V C0G 0402"
 			(at 270.51 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -14650,7 +13984,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1576"
+		(property "LCSC" "C1554"
 			(at 265.43 94.488 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14660,7 +13994,7 @@
 				)
 			)
 		)
-		(property "MFGPN" "0402CG6R8C500NT"
+		(property "MFGPN" "0402CG200J500NT"
 			(at 270.51 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -14671,7 +14005,7 @@
 				)
 			)
 		)
-		(property "link" "https://www.lcsc.com/product-detail/C1576.html"
+		(property "link" "https://www.lcsc.com/product-detail/C1554.html"
 			(at 270.51 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -14704,7 +14038,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402CG6R8C500NT"
+		(property "MPN" "0402CG200J500NT"
 			(at 270.51 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -14748,7 +14082,7 @@
 				)
 			)
 		)
-		(property "Line Total" "0.0046"
+		(property "Line Total" "0.002"
 			(at 270.51 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -14759,7 +14093,7 @@
 				)
 			)
 		)
-		(property "Unit Price" "0.0023"
+		(property "Unit Price" "0.001"
 			(at 270.51 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -14787,7 +14121,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 76.2 102.87 0)
+		(at 76.2 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14797,7 +14131,7 @@
 		(dnp no)
 		(uuid "63afb2c6-b099-4b79-baaa-d040ecd512cf")
 		(property "Reference" "#FLG02"
-			(at 76.2 100.965 0)
+			(at 76.2 98.425 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14808,7 +14142,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 76.2 99.06 0)
+			(at 76.2 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14818,7 +14152,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 76.2 102.87 0)
+			(at 76.2 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14829,7 +14163,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 102.87 0)
+			(at 76.2 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14840,7 +14174,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 76.2 102.87 0)
+			(at 76.2 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15240,7 +14574,7 @@
 				)
 			)
 		)
-		(property "Line Total" "0.012"
+		(property "Line Total" "0.0096"
 			(at 300.99 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -15355,205 +14689,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 279.4 100.33 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6f9cbb1d-6548-4e8e-b564-48ded2ae4cfe")
-		(property "Reference" "R10"
-			(at 279.4 95.758 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 279.3722 100.4209 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 279.4 102.108 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C17168.pdf"
-			(at 279.4 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "RES 0Ω ±1% 62.5mW 0402"
-			(at 279.4 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C17168"
-			(at 279.4 97.79 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFGPN" "0402WGF0000TCE"
-			(at 279.4 100.33 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C17168.html"
-			(at 279.4 100.33 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFG" "UNI-ROYAL"
-			(at 279.4 102.108 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" ""
-			(at 279.4 100.33 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0402WGF0000TCE"
-			(at 279.4 100.33 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Name" ""
-			(at 279.4 100.33 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 279.4 100.33 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Price/Stock" ""
-			(at 279.4 100.33 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Line Total" "0.0024"
-			(at 279.4 100.33 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Unit Price" "0.0012"
-			(at 279.4 100.33 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b93e0744-cb34-4b52-8637-432d520e7fcb")
-		)
-		(pin "2"
-			(uuid "4e810e7f-4940-498f-8575-2759661377e4")
-		)
-		(instances
-			(project "ESP32S3 Dev Board"
-				(path "/50801038-c9eb-47a5-b248-5dd20448c4b5"
-					(reference "R10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
 		(at 374.65 156.21 270)
 		(unit 1)
@@ -15627,84 +14762,6 @@
 			(project "ESP32S3 Dev Board"
 				(path "/50801038-c9eb-47a5-b248-5dd20448c4b5"
 					(reference "#PWR031")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 306.07 156.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "70a00e33-40f0-446a-9ac1-42bc675559ff")
-		(property "Reference" "#PWR021"
-			(at 306.07 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 306.07 151.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 306.07 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 306.07 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 306.07 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "58542076-6d10-44ce-9621-bf0cc4fb9a3b")
-		)
-		(instances
-			(project "ESP32S3 Dev Board"
-				(path "/50801038-c9eb-47a5-b248-5dd20448c4b5"
-					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -15989,84 +15046,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 306.07 172.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "75d55fdc-fbdc-4ef3-a6f8-bd17dd19e74c")
-		(property "Reference" "#PWR020"
-			(at 306.07 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 306.07 177.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 306.07 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 306.07 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 306.07 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3e0abf53-bb89-4fb6-8b08-43fa272b8a7b")
-		)
-		(instances
-			(project "ESP32S3 Dev Board"
-				(path "/50801038-c9eb-47a5-b248-5dd20448c4b5"
-					(reference "#PWR020")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 86.36 60.96 0)
 		(unit 1)
 		(body_style 1)
@@ -16307,7 +15286,7 @@
 				)
 			)
 		)
-		(property "Line Total" "0.1683"
+		(property "Line Total" "0.1122"
 			(at 320.04 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -16366,7 +15345,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "6.8pF"
+		(property "Value" "20pF"
 			(at 272.415 109.3533 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16388,7 +15367,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C1576.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C1554.pdf"
 			(at 270.51 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -16399,7 +15378,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 6.8pF 50V C0G 0402"
+		(property "Description" "CAP CER 20pF 50V C0G 0402"
 			(at 270.51 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -16410,7 +15389,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1576"
+		(property "LCSC" "C1554"
 			(at 265.43 108.712 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16420,7 +15399,7 @@
 				)
 			)
 		)
-		(property "MFGPN" "0402CG6R8C500NT"
+		(property "MFGPN" "0402CG200J500NT"
 			(at 270.51 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -16431,7 +15410,7 @@
 				)
 			)
 		)
-		(property "link" "https://www.lcsc.com/product-detail/C1576.html"
+		(property "link" "https://www.lcsc.com/product-detail/C1554.html"
 			(at 270.51 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -16464,7 +15443,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402CG6R8C500NT"
+		(property "MPN" "0402CG200J500NT"
 			(at 270.51 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -16508,7 +15487,7 @@
 				)
 			)
 		)
-		(property "Line Total" "0.0046"
+		(property "Line Total" "0.002"
 			(at 270.51 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -16519,7 +15498,7 @@
 				)
 			)
 		)
-		(property "Unit Price" "0.0023"
+		(property "Unit Price" "0.001"
 			(at 270.51 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -16948,7 +15927,7 @@
 				)
 			)
 		)
-		(property "Line Total" "0.012"
+		(property "Line Total" "0.0096"
 			(at 99.06 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -17107,7 +16086,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C1985240.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C130253.pdf"
 			(at 264.16 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -17118,7 +16097,7 @@
 				)
 			)
 		)
-		(property "Description" "CRYSTAL 32.768kHz 6pF SMD"
+		(property "Description" "CRYSTAL 32.768kHz 12.5pF SMD"
 			(at 264.16 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -17129,7 +16108,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1985240"
+		(property "LCSC" "C130253"
 			(at 256.286 101.6 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17139,7 +16118,7 @@
 				)
 			)
 		)
-		(property "MFGPN" "ABS07-120-32.768KHZ-T"
+		(property "MFGPN" "ABS07-32.768KHZ-T"
 			(at 264.16 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -17150,7 +16129,7 @@
 				)
 			)
 		)
-		(property "link" "https://www.lcsc.com/product-detail/C1985240.html"
+		(property "link" "https://www.lcsc.com/product-detail/C130253.html"
 			(at 264.16 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -17183,7 +16162,7 @@
 				)
 			)
 		)
-		(property "MPN" "ABS07-120-32.768KHZ-T"
+		(property "MPN" "ABS07-32.768KHZ-T"
 			(at 264.16 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -17227,7 +16206,7 @@
 				)
 			)
 		)
-		(property "Line Total" "0.6128"
+		(property "Line Total" "0.4635"
 			(at 264.16 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -17238,7 +16217,7 @@
 				)
 			)
 		)
-		(property "Unit Price" "0.6128"
+		(property "Unit Price" "0.4635"
 			(at 264.16 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -17630,7 +16609,7 @@
 				)
 			)
 		)
-		(property "Line Total" "0.012"
+		(property "Line Total" "0.0096"
 			(at 162.56 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -17662,6 +16641,219 @@
 			(project "ESP32S3 Dev Board"
 				(path "/50801038-c9eb-47a5-b248-5dd20448c4b5"
 					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:SS34")
+		(at 281.94 160.02 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8dba5228-b908-4095-a96b-686cc4dfcb96")
+		(property "Reference" "D5"
+			(at 283.21 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SS34"
+			(at 284.226 155.448 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 281.94 155.575 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C8678.pdf"
+			(at 281.94 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DIODE SCHOTTKY 40V SMA(DO-214AC)"
+			(at 281.94 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C8678"
+			(at 281.94 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MDD(Microdiode Semiconductor)"
+			(at 281.94 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFGPN" "SS34"
+			(at 281.94 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "link" "https://www.lcsc.com/product-detail/C8678.html"
+			(at 281.94 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG" "MDD(Microdiode Semiconductor)"
+			(at 281.94 155.575 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 281.94 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SS34"
+			(at 281.94 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 281.94 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 281.94 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 281.94 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Line Total" "0.1416"
+			(at 281.94 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Unit Price" "0.0354"
+			(at 281.94 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4e83b7a7-90bd-4d23-b339-9b74972cb56e")
+		)
+		(pin "1"
+			(uuid "5d26615e-bce8-41a6-aeac-aae9310cf203")
+		)
+		(instances
+			(project "ESP32S3 Dev Board"
+				(path "/50801038-c9eb-47a5-b248-5dd20448c4b5"
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -17962,207 +17154,6 @@
 		)
 	)
 	(symbol
-		(lib_id "jlcpcb-basic-capacitor-0402:1uF,25V,X5R ")
-		(at 297.18 165.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9c7f3693-5022-4b83-8113-356e862a5700")
-		(property "Reference" "C5"
-			(at 298.196 162.306 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 298.704 165.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 297.18 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C2846677.pdf"
-			(at 297.18 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "CAP CER 10uF 10V X5R 0402"
-			(at 297.18 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFG" "FH"
-			(at 297.18 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.001 0.001)
-				)
-			)
-		)
-		(property "LCSC" "C2846677"
-			(at 301.498 167.386 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFGPN" "0402X106M100NT"
-			(at 297.18 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C2846677.html"
-			(at 297.18 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" ""
-			(at 297.18 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0402X106M100NT"
-			(at 297.18 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Name" ""
-			(at 297.18 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 297.18 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Price/Stock" ""
-			(at 297.18 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Line Total" "0.1683"
-			(at 297.18 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Unit Price" "0.0561"
-			(at 297.18 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1b555c00-70db-4c8a-85e3-8f08f298ab51")
-		)
-		(pin "2"
-			(uuid "4160f5d1-121d-4871-aa85-bb9acb14bb8f")
-		)
-		(instances
-			(project "ESP32S3 Dev Board"
-				(path "/50801038-c9eb-47a5-b248-5dd20448c4b5"
-					(reference "C5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 232.41 41.91 0)
 		(unit 1)
@@ -18260,8 +17251,8 @@
 				)
 			)
 		)
-		(property "Value" "22"
-			(at 361.9778 67.2191 90)
+		(property "Value" "0402,22"
+			(at 369.57 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18281,7 +17272,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C25152.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25092.pdf"
 			(at 361.95 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -18292,7 +17283,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 22Ω ±5% 62.5mW 0402"
+		(property "Description" "RES 22Ω ±1% 62.5mW 0402"
 			(at 361.95 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -18303,7 +17294,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25152"
+		(property "LCSC" "C25092"
 			(at 361.95 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18313,7 +17304,7 @@
 				)
 			)
 		)
-		(property "MFGPN" "0402WGJ0220TCE"
+		(property "MFGPN" "0402WGF220JTCE"
 			(at 361.95 67.31 90)
 			(hide yes)
 			(show_name no)
@@ -18324,7 +17315,7 @@
 				)
 			)
 		)
-		(property "link" "https://www.lcsc.com/product-detail/C25152.html"
+		(property "link" "https://www.lcsc.com/product-detail/C25092.html"
 			(at 361.95 67.31 90)
 			(hide yes)
 			(show_name no)
@@ -18357,7 +17348,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGJ0220TCE"
+		(property "MPN" "0402WGF220JTCE"
 			(at 361.95 67.31 90)
 			(hide yes)
 			(show_name no)
@@ -18401,7 +17392,7 @@
 				)
 			)
 		)
-		(property "Line Total" "0.0034"
+		(property "Line Total" "0.004"
 			(at 361.95 67.31 90)
 			(hide yes)
 			(show_name no)
@@ -18412,7 +17403,7 @@
 				)
 			)
 		)
-		(property "Unit Price" "0.0017"
+		(property "Unit Price" "0.001"
 			(at 361.95 67.31 90)
 			(hide yes)
 			(show_name no)
@@ -18751,7 +17742,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 257.81 160.02 0)
+		(at 252.73 160.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18761,7 +17752,7 @@
 		(dnp no)
 		(uuid "b74efea5-851b-4894-a0f1-29d2dbd2bb8c")
 		(property "Reference" "J8"
-			(at 259.842 154.94 0)
+			(at 254.762 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18772,7 +17763,7 @@
 			)
 		)
 		(property "Value" "Conn_01x01_Pin"
-			(at 273.304 156.972 0)
+			(at 268.224 156.972 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18783,7 +17774,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Wire:SolderWirePad_1x01_SMD_1.5x3mm"
-			(at 257.81 160.02 0)
+			(at 252.73 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18794,7 +17785,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 257.81 160.02 0)
+			(at 252.73 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18805,7 +17796,7 @@
 			)
 		)
 		(property "Description" "Solder wire pad - no component to buy"
-			(at 257.81 160.02 0)
+			(at 252.73 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18816,7 +17807,7 @@
 			)
 		)
 		(property "LCSC" "N/A"
-			(at 257.81 160.02 0)
+			(at 252.73 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18827,7 +17818,7 @@
 			)
 		)
 		(property "MFGPN" "N/A"
-			(at 257.81 160.02 0)
+			(at 252.73 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18838,7 +17829,7 @@
 			)
 		)
 		(property "link" "N/A"
-			(at 257.81 160.02 0)
+			(at 252.73 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18849,7 +17840,7 @@
 			)
 		)
 		(property "MFG" "N/A"
-			(at 257.81 160.02 0)
+			(at 252.73 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18860,7 +17851,7 @@
 			)
 		)
 		(property "Height" ""
-			(at 257.81 160.02 0)
+			(at 252.73 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18871,7 +17862,7 @@
 			)
 		)
 		(property "MPN" "N/A"
-			(at 257.81 160.02 0)
+			(at 252.73 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18882,7 +17873,7 @@
 			)
 		)
 		(property "Manufacturer_Name" ""
-			(at 257.81 160.02 0)
+			(at 252.73 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18893,7 +17884,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 257.81 160.02 0)
+			(at 252.73 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18904,7 +17895,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 257.81 160.02 0)
+			(at 252.73 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18915,7 +17906,7 @@
 			)
 		)
 		(property "Line Total" "0"
-			(at 257.81 160.02 0)
+			(at 252.73 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18926,7 +17917,7 @@
 			)
 		)
 		(property "Unit Price" "0"
-			(at 257.81 160.02 0)
+			(at 252.73 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18970,7 +17961,7 @@
 			)
 		)
 		(property "Value" "USBLC6-2P6"
-			(at 111.76 67.31 90)
+			(at 112.395 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19013,7 +18004,7 @@
 			)
 		)
 		(property "LCSC" "C2827693"
-			(at 110.49 64.77 90)
+			(at 111.125 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19362,84 +18353,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 284.48 172.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bdd90557-da13-4772-8d8d-cd2b8728dae4")
-		(property "Reference" "#PWR014"
-			(at 284.48 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 284.48 177.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 284.48 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 284.48 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 284.48 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "604f8410-c622-4747-80d6-c0c5e78ee987")
-		)
-		(instances
-			(project "ESP32S3 Dev Board"
-				(path "/50801038-c9eb-47a5-b248-5dd20448c4b5"
-					(reference "#PWR014")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 39.37 73.66 0)
 		(unit 1)
 		(body_style 1)
@@ -19587,84 +18500,6 @@
 			(project "ESP32S3 Dev Board"
 				(path "/50801038-c9eb-47a5-b248-5dd20448c4b5"
 					(reference "#FLG03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 297.18 172.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c0fc0bcd-5c2f-4c01-b3c7-b6f4bfa8a39e")
-		(property "Reference" "#PWR019"
-			(at 297.18 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 297.18 177.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 297.18 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 297.18 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 297.18 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7fec95ea-156c-44c4-b812-5de3fe6f8ee3")
-		)
-		(instances
-			(project "ESP32S3 Dev Board"
-				(path "/50801038-c9eb-47a5-b248-5dd20448c4b5"
-					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -19952,7 +18787,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 261.62 149.86 90)
+		(at 294.64 168.91 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19962,7 +18797,7 @@
 		(dnp no)
 		(uuid "c9d3c95a-3d95-46e9-9513-ed642fdb7f9e")
 		(property "Reference" "#PWR017"
-			(at 267.97 149.86 0)
+			(at 300.99 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19973,7 +18808,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 264.922 149.86 90)
+			(at 297.942 168.91 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19984,7 +18819,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 261.62 149.86 0)
+			(at 294.64 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19995,7 +18830,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 261.62 149.86 0)
+			(at 294.64 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20006,7 +18841,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 261.62 149.86 0)
+			(at 294.64 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20267,7 +19102,7 @@
 				)
 			)
 		)
-		(property "Line Total" "0.3366"
+		(property "Line Total" "0.1683"
 			(at 88.9 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -21000,7 +19835,7 @@
 				)
 			)
 		)
-		(property "Line Total" "0.1062"
+		(property "Line Total" "0.1416"
 			(at 280.67 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -21213,7 +20048,7 @@
 				)
 			)
 		)
-		(property "Line Total" "0.1062"
+		(property "Line Total" "0.1416"
 			(at 280.67 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -21647,7 +20482,7 @@
 				)
 			)
 		)
-		(property "Line Total" "0.1683"
+		(property "Line Total" "0.1122"
 			(at 269.24 170.18 90)
 			(hide yes)
 			(show_name no)
@@ -21686,7 +20521,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 85.09 41.91 0)
+		(at 87.63 41.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21696,7 +20531,7 @@
 		(dnp no)
 		(uuid "e51b6817-bee4-430b-b1bc-17675d06f8bd")
 		(property "Reference" "#PWR04"
-			(at 85.09 48.26 0)
+			(at 87.63 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21707,7 +20542,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 85.0292 45.7383 0)
+			(at 87.5692 45.7383 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21717,7 +20552,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 85.09 41.91 0)
+			(at 87.63 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21728,7 +20563,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 41.91 0)
+			(at 87.63 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21739,7 +20574,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 85.09 41.91 0)
+			(at 87.63 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
