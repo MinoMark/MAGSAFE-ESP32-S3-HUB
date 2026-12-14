@@ -3,7 +3,7 @@ title: "Custom ESP32-S3 hub with MAGSAFE!"
 github: "https://github.com/MinoMark/MAGSAFE-ESP32-S3-HUB"
 description: "I'm using an ESP32-S3-WROOM-1-N16R8 with MAGSAFE to create a hub to control varius things around the house, or just a basic desk accessory, this project will have 1 speaker with an adapter from my custom pcb encasing to hold the amplifier and the speakers using simple Interfaces for the audio amplifier!\n\nA battery will be included as well, so there will be a 5v to 3.3v reduction circuirt (MAGSAFE causes this)."
 created_at: "2026-11-05"
-total_time: "19h 24m"
+total_time: "19h 30m"
 ---
 
 # November 5, 2026: Design the first schematic
@@ -177,3 +177,13 @@ I also bought a hotplate for soldering so I'm able to manufacture this myself. I
 ![](https://fabricate.hackclub-assets.com/3d496606774a7ebe66694b345ec9230b99ad05dee0f230d326830546c4ba5cc5/image-png/Screenshot%202026-12-03%20174656.png)
 
 **Total time spent: 1h**
+
+# December 14, 2026: BOM & PCB Price Fixes
+
+Fixed the reviewer's request and replaced more expensive components, such as thermal paste, with a cheaper alternative. As well as that, I've also changed the quantity of the PCBs. 
+
+This allowed me to reduce the cost down to 108 dollars, which is a huge improvement and could save lots of money in the future.
+
+![](https://fabricate.hackclub-assets.com/2121d81b06d980183785fe05d93ea94e0d19ec5f191f18216ac4ff20872e3410/image-png/Screenshot%202026-12-15%20073740.png)
+
+**Total time spent: 6m**
